@@ -1,0 +1,23 @@
+This project is developed to create a student grade calculator using Python functions.
+
+The system allows users to enter student details and marks through user input.
+
+Users can enter the student's name and marks for three different subjects.
+
+The program calculates the total marks obtained by adding the marks of all three subjects.
+
+The average mark is calculated based on the total marks obtained.
+
+The program assigns a grade based on the student's average marks.
+
+Students scoring 90 and above receive an A Grade.
+
+Students scoring 75 and above receive a B Grade.
+
+Students scoring 50 and above receive a C Grade.
+
+Students scoring below 50 receive a Fail result.
+
+The final result displays the student's name, total marks, average marks, and grade.
+
+This project helps in understanding Python functions, user input, variables, return values, arithmetic operations, conditional statements, and modular programming.
